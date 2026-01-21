@@ -1,0 +1,6 @@
+{
+  "name": "weather-plugin",
+  "version": "1.0.0",
+  "description": "Weather forecasting agent with multi-model comparison (ECMWF, GFS, HRRR, ICON, AI models)",
+  "agents": ["agents/weather-forecaster.md"]
+}
